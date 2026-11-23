@@ -56,6 +56,8 @@ export function spendToday(s: StateCode | 'US') {
   const p = spendPerDeath(s); const k = latestFuneralIndex / FA[String(P.cpi.baseYear)];
   return { all: p.all == null ? null : p.all * k, homes: p.homes == null ? null : p.homes * k, cemeteries: p.cemeteries == null ? null : p.cemeteries * k, factor: k };
 }
+/** Years from the latest month of the funeral index to July 2027 (mid-year), for the 2027 estimate. */
+export const yearsTo2027Mid = () => { const [y, mo] = latestMonth.split('-').map(Number); return Math.max(0, (2027 - y) * 12 + (7 - mo)) / 12; };
 /** A cost of today grown at a yearly rate for some years. */
 export const grow = (amount: number, rate: number, years: number) => amount * Math.pow(1 + rate, Math.max(0, years));
 

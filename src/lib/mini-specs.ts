@@ -43,6 +43,13 @@ const SPECS: Record<string, MiniSpec> = {
     run: (v) => { const s = st(v.state); const t = E.spendToday(s);
       return { head: [`Average funeral cost in ${E.stateName(s)} today`, m(t.all as number)], sous: `Every kind of funeral in ${E.stateName(s)}, from a simple cremation to a full burial, at today’s prices. Not a quote.`, rows: [['Funeral homes', t.homes == null ? 'withheld by Census' : m(t.homes)], ['Cemeteries and crematories', t.cemeteries == null ? 'withheld by Census' : m(t.cemeteries)], ['Rank among the 50 states and DC (1 = most expensive)', `${E.rankOf(s)}`], ['United States average, today', m(usToday())]], note: 'What funeral homes, cemeteries and crematories in the state took in per death in 2022 (Census Bureau), updated to today’s prices.' }; },
   },
+  y2027: {
+    // Campagne 2027 (2026-11-23): today's state average carried to mid-2027 at the 2015-2025 trend, shown as an estimate.
+    title: 'Funeral cost in 2027, estimated by state', cta: 'What is left to pay after the VA, Social Security and savings', ctaPage: 'home', sansMention: true,
+    inputs: [stateIn('TX')],
+    run: (v) => { const s = st(v.state); const t = E.spendToday(s).all as number; const tr = E.funeralTrend(); const e = E.grow(t, tr, E.yearsTo2027Mid());
+      return { head: [`Average funeral cost in ${E.stateName(s)} by mid-2027, estimate`, m(e)], sous: `Today’s average for ${E.stateName(s)}, every kind of funeral, carried to July 2027 at ${pct(tr, 1)} a year. An estimate, not a quote.`, rows: [['Today', m(t)], ['Increase by mid-2027', m(e - t)], ['VA burial and plot allowance, death from October 1, 2026 to September 30, 2027', m(E.vaAllowance('nonService').total)]], note: `Method: Census spending per death in 2022, raised by the BLS funeral price index to ${E.latestMonth}, then by its ${P.cpi.trendFrom}-${P.cpi.trendTo} average yearly rise. The real 2027 index will differ.` }; },
+  },
   inflation: {
     title: 'A funeral price carried to today', cta: 'Funeral costs in your state', ctaPage: 'funeral-costs-by-state',
     inputs: [money('amount', 'A funeral bill or price', Math.round(E.spendPerDeath('US').all as number), 'Loaded: US spending per death in 2022'), { id: 'year', label: 'Year of that price', def: 2022, max: E.lastFullYear, help: `${E.firstYear} to ${E.lastFullYear}` }, { id: 'ahead', label: 'Years from now', def: 10, unit: 'yrs', max: 60 }],

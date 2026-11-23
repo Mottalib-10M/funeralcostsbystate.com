@@ -296,12 +296,24 @@
     "topBracketBase": 345800,
     "lookbackYears": 3
   },
+  "estate2027": {
+    "basicExclusion": 15480000,
+    "annualGiftExclusion": 20000,
+    "published": "2026-11-05",
+    "note": "Rev. Proc. 2026-35, sections 3.44 and 3.46(1), for calendar year 2027."
+  },
   "cpi": {
     "baseYear": 2022,
     "trendFrom": 2015,
     "trendTo": 2025
   },
   "sources": {
+    "irs_rp2635": {
+      "label": {
+        "en": "IRS, Revenue Procedure 2026-35: inflation-adjusted items for 2027 (PDF, November 5, 2026)"
+      },
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+    },
     "census_ec": {
       "label": {
         "en": "Census Bureau, 2022 Economic Census, sector 81 data files (EC2281BASIC, death care services)"
