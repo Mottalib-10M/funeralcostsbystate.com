@@ -19,7 +19,7 @@ export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners publis
  *  declare ici sans page qui le couvre est une declaration fausse. */
 export const KNOWS_ABOUT: Record<string, string[]> = {"en": ["Funeral and cemetery spending per death by state", "Funeral price inflation (CPI funeral expenses)", "FTC Funeral Rule and the General Price List", "VA burial and plot allowances", "Social Security lump-sum death payment", "Final expense and burial insurance break-even", "Graded and guaranteed issue death benefits", "Life insurance needs (DIME method)", "Term life payout probability from NCHS life tables", "Group-term life imputed income (IRS Table 2-2)", "Life insurance and the federal estate tax"]};
 export const CONTACT_EMAIL = "contact@funeralcostsbystate.com";
-export const THEME_COLOR = '#4A3F6B';
+export const THEME_COLOR = '#0A3161';
 export const LOGO_SYMBOL = 'FC';
 export const BING_VERIFY_CODE = '';
 export const GOOGLE_VERIFY_CODE = '';
