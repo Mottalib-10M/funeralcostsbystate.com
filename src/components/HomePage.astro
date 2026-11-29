@@ -62,12 +62,14 @@ const DESC = `Funeral cost by state for 2026: what a funeral costs where you liv
 const groups = GROUPS_ORDER.map((g) => ({ g, pages: PAGES.filter((p) => p.group === g) })).filter((x) => x.pages.length);
 ---
 <PageLayout title="Funeral Cost by State 2026: Calculator After VA and SSA" description={DESC} lang={lang} jsonLd={jsonLd} faqs={faqs}>
-  <header class="mb-3">
+  <Fragment slot="bandeau">
+  <header>
     <h1 class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">Funeral costs by state: what a funeral costs today, and what is left to pay</h1>
     <p class="mt-2 text-base text-navy-700 sm:text-lg">A death in the United States costs about <strong>{m(usNow.all as number)}</strong> in funeral and cemetery spending today, from {m(E.spendToday(lo).all as number)} in {E.stateName(lo)} to {m(E.spendToday(hi).all as number)} in {E.stateName(hi)}. Pick the state below.</p>
     <p class="mt-1 text-xs text-navy-600">Independent site, not an insurer or a broker, and not a funeral home or a government agency. No quote form, no phone call.</p>
   </header>
-  <div data-outil class="mb-4"><Tool tool={{ kind: 'funeral' }} primary={true} /></div>
+  <div data-outil class="mt-4"><Tool tool={{ kind: 'funeral' }} primary={true} /></div>
+  </Fragment>
   {/* Portes d'entrée par profil (testeurs naïfs du 2026-11-10, règle 2) : juste sous le calculateur, des boutons, pas un lien noyé. */}
   <nav aria-label="Start from your situation" class="not-prose mb-6 grid gap-2 sm:grid-cols-2" data-portes>
     <a href={route('va-burial-benefits', lang)} class="rounded-lg border border-navy-300 bg-white px-4 py-3 text-navy-900 hover:bg-navy-50"><span class="block font-semibold">The person was a veteran</span><span class="block text-sm text-navy-700">What the VA (Department of Veterans Affairs) pays, and who claims it</span></a>

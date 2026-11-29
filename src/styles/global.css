@@ -195,3 +195,17 @@ body :is(a,div,button,aside)[class*="fixed"][class*="bottom-"]:not(nav):not(#z),
 main > div > header:has(h1) { clip-path:inset(-3rem -100vmax 0) !important; }
 #main-content > div:has(> nav[aria-label="Breadcrumb"]) { position:relative; z-index:1; }
 #main-content:has(> div > header h1) nav[aria-label="Breadcrumb"] :is(a,span,li,ol) { color:#fff !important; }
+/* Bandeau unique (recette du 2026-11-28) : fil d'Ariane, titre, chapeau et simulateur dans un seul conteneur peint [data-bandeau],
+   sur toutes les pages. Avant : bandeau sur l'accueil seulement (pages intérieures au titre sur fond clair). */
+main [data-bandeau] { background:#0A3161; }
+main [data-bandeau] :is(a,span,li,p,h1,time,small,strong,em,div):not([data-outil],[data-outil] *) { color:#fff !important; }
+main [data-bandeau] [data-outil] { color:var(--color-navy-900); }
+main [data-bandeau] .kicker { color:#F3B4C4 !important; }
+main [data-bandeau] a:not([data-outil] *) { text-decoration:underline; text-decoration-color:currentColor; text-decoration-thickness:1px; text-underline-offset:3px; }
+main [data-bandeau] h1 { letter-spacing:-0.02em; }
+main [data-bandeau] > div { padding-bottom:1.75rem; }
+/* Page qui s'ouvre sur une section grise (à propos, légales) : elle colle au bandeau, sans ruban blanc entre les deux. */
+main > [data-bandeau] + div:has(> div.prose:first-child) { padding-top:0 !important; }
+/* Simulateur à deux colonnes : la colonne courte suit la lecture au lieu de laisser un grand vide dessous. Écran assez haut seulement. */
+@media (min-width: 1024px) and (min-height: 720px) { main .grid > :is(form, [aria-live]) { position: sticky; top: 6rem; align-self: start; } }
+main [data-bandeau] [data-outil] .rechner { margin-bottom:0; }

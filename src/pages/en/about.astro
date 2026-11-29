@@ -12,7 +12,7 @@ const n = PAGES.length + 3;
 const nSrc = Object.keys(h.P.sources).length;
 ---
 <PageLayout title="Funeral Costs by State: who works out these funeral sums" description="Who publishes Funeral Costs by State, why it builds costs from Census, BLS and NCHS data instead of quotes, and where its VA, SSA and IRS figures come from." lang={lang} jsonLd={[personSchema(lang), organizationSchema(lang), profilePageSchema({ path: route('about', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path: route('about', lang) }])]} breadcrumbs={[{ label: 'About' }]}>
-  <header class="mb-6"><p class="kicker">About</p><h1 class="mt-1 text-3xl font-bold text-navy-900 md:text-4xl">Who works out the figures on Funeral Costs by State</h1></header>
+  <header slot="bandeau"><p class="kicker">About</p><h1 class="mt-1 text-3xl font-bold text-navy-900 md:text-4xl">Who works out the figures on Funeral Costs by State</h1></header>
   <div class="prose prose-slate max-w-none">
     <div class="not-prose mb-6"><div class="text-lg font-semibold text-navy-900">{AUTHOR_NAME}</div><div class="text-navy-700">{AUTHOR_ROLE[lang]}</div></div>
     <p>Funeral Costs by State is published by Radif Partners, a company that builds free calculators on public data. It is for people in the United States who are planning or paying for a funeral, or deciding whether to buy a policy to pay for one: someone in their sixties weighing a final expense offer seen on television, the child of a veteran sorting out what the VA will pay, a family comparing two price lists.</p>
