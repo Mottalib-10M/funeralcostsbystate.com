@@ -24,9 +24,9 @@ const nSrc = Object.keys(h.P.sources).length;
     <h2>What we are not</h2>
     <p>We are not an insurer, a broker, a funeral home, a cemetery or a government agency. We do not arrange insurance or funerals, we do not recommend a product or a provider, and nothing here is financial, tax or legal advice. Whether a policy suits you is for you and a licensed agent or adviser to judge; VA and Social Security claims are decided only by those agencies.</p>
     <h2>How the site is paid for</h2>
-    <p>It is free and needs no account, no e-mail and no phone number. We sell no policies or funerals, take no commission and pass no details to anyone. If advertising is added one day it will never sit above a calculator, and it cannot use what you type, because nothing you type leaves your browser.</p>
+    <p>Nothing on this site is for sale. No burial policy, no prepaid funeral plan, no cemetery plot, and no referral fee from a funeral home that might want your family as a client. The calculators run in your browser, so a state, an age or a premium you type stays on your device and cannot be passed to an agent. If ads ever pay for the site, they will sit below the results, never above them.</p>
     <h2>Tell us when a figure is wrong</h2>
-    <p>Write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> with the page, the values you entered and the source you rely on. The <a href={route('editorial', lang)}>editorial policy</a> explains how a correction is made. The site has {n} indexed pages, listed in the footer.</p>
+    <p>Spotted a state figure, a VA amount or an index month that looks wrong? Send it to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>, naming the page and the federal table or rule that shows otherwise, and we will check it against that source and fix the page. We cannot answer questions about a pending VA burial claim or a Social Security death payment: only those agencies decide them. How we handle a fix is set out in the <a href={route('editorial', lang)}>editorial policy</a>. The site has {n} indexed pages, listed in the footer.</p>
     <p class="text-sm text-navy-600">Figures last read on <time datetime={LAST_UPDATED}>{displayDate(LAST_UPDATED, 'en-US')}</time>.</p>
   </div>
 </PageLayout>

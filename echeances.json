@@ -1,0 +1,5 @@
+[
+  {"page": "/en/funeral-costs-2027/", "chiffre": "Coût moyen par État à mi-2027 (estimation sur l'indice BLS) : remplacer par l'indice réel de juillet 2027", "source": "BLS, CPI-U funeral expenses CUUR0000SEGD02, https://data.bls.gov/timeseries/CUUR0000SEGD02", "relireLe": "2027-08-15"},
+  {"page": "/en/", "chiffre": "Indice BLS des prix funéraires, dernier mois (le site dit suivre chaque parution) : décembre 2026 à ajouter (python3 -I scripts/data/build-data.py après suppression de data/raw/bls_2026.json)", "source": "BLS, CUUR0000SEGD02, https://data.bls.gov/timeseries/CUUR0000SEGD02", "relireLe": "2027-01-15"},
+  {"page": "/en/funeral-costs-2027/", "chiffre": "Allocations VA obsèques, concession et pierre tombale pour les décès à partir du 1er octobre 2027", "source": "https://www.va.gov/burials-memorials/veterans-burial-allowance/", "relireLe": "2027-10-05"}
+]

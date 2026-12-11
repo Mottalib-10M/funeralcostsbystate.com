@@ -17,8 +17,8 @@ describe('Census 2022 death-care revenue per death', () => {
     expect(E.spendPerDeath('US').all).toBeCloseTo(23396061000 / 3305319.5, 6);
     expect(Math.round(E.spendPerDeath('US').all as number)).toBe(7078);
   });
-  it('Texas: $1,726,191,000 over (261,155 + 232,364) / 2 deaths', () => {
-    expect(E.spendPerDeath('TX').all).toBeCloseTo(1726191000 / 246759.5, 6);
+  it('Texas: $1,726,191,000 over (260,655 + 231,625) / 2 deaths (Vintage 2025)', () => {
+    expect(E.spendPerDeath('TX').all).toBeCloseTo(1726191000 / 246140, 6);
   });
   it('withheld figures stay empty (Alaska and Wyoming split), never estimated', () => {
     expect(E.spendPerDeath('AK').homes).toBeNull();

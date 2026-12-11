@@ -322,9 +322,9 @@
     },
     "census_pop": {
       "label": {
-        "en": "Census Bureau, Vintage 2024 state population totals and components of change (NST-EST2024-ALLDATA)"
+        "en": "Census Bureau, Vintage 2025 state population totals and components of change (NST-EST2025-ALLDATA)"
       },
-      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/"
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/"
     },
     "nchs_us": {
       "label": {

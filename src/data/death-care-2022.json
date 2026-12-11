@@ -1,5 +1,5 @@
 {
-"source": "U.S. Census Bureau, 2022 Economic Census, table EC2281BASIC (NAICS 8122, 812210, 812220, all establishments); U.S. Census Bureau, Vintage 2024 population estimates, NST-EST2024-ALLDATA (DEATHS2022 = 1 July 2021 to 30 June 2022, DEATHS2023 = 1 July 2022 to 30 June 2023).",
+"source": "U.S. Census Bureau, 2022 Economic Census, table EC2281BASIC (NAICS 8122, 812210, 812220, all establishments); U.S. Census Bureau, Vintage 2025 population estimates, NST-EST2025-ALLDATA (DEATHS2022 = 1 July 2021 to 30 June 2022, DEATHS2023 = 1 July 2022 to 30 June 2023).",
 "us": {
 "all": 23396061000,
 "homes": 17826001000,
@@ -9,7 +9,7 @@
 "estab": 20574,
 "deathsEst2022": 3456354,
 "deathsEst2023": 3154285,
-"pop2022": 334017321
+"pop2022": 333996304
 },
 "states": {
 "AL": {
@@ -20,9 +20,9 @@
 "estabHomes": 282,
 "estabCemeteries": 72,
 "estab": 354,
-"deathsEst2022": 67246,
-"deathsEst2023": 60059,
-"pop2022": 5076181
+"deathsEst2022": 67263,
+"deathsEst2023": 60111,
+"pop2022": 5076868
 },
 "AK": {
 "name": "Alaska",
@@ -32,9 +32,9 @@
 "estabHomes": null,
 "estabCemeteries": null,
 "estab": 22,
-"deathsEst2022": 6388,
-"deathsEst2023": 5597,
-"pop2022": 734442
+"deathsEst2022": 6470,
+"deathsEst2023": 5616,
+"pop2022": 733659
 },
 "AZ": {
 "name": "Arizona",
@@ -44,9 +44,9 @@
 "estabHomes": 142,
 "estabCemeteries": 47,
 "estab": 189,
-"deathsEst2022": 79806,
-"deathsEst2023": 70779,
-"pop2022": 7377566
+"deathsEst2022": 79842,
+"deathsEst2023": 70826,
+"pop2022": 7370065
 },
 "AR": {
 "name": "Arkansas",
@@ -56,9 +56,9 @@
 "estabHomes": 210,
 "estabCemeteries": 49,
 "estab": 259,
-"deathsEst2022": 40295,
-"deathsEst2023": 36414,
-"pop2022": 3047704
+"deathsEst2022": 40393,
+"deathsEst2023": 36406,
+"pop2022": 3047429
 },
 "CA": {
 "name": "California",
@@ -68,9 +68,9 @@
 "estabHomes": 810,
 "estabCemeteries": 284,
 "estab": 1094,
-"deathsEst2022": 318719,
-"deathsEst2023": 303733,
-"pop2022": 39142414
+"deathsEst2022": 318097,
+"deathsEst2023": 303116,
+"pop2022": 39125347
 },
 "CO": {
 "name": "Colorado",
@@ -80,9 +80,9 @@
 "estabHomes": 128,
 "estabCemeteries": 56,
 "estab": 184,
-"deathsEst2022": 49577,
-"deathsEst2023": 45275,
-"pop2022": 5850935
+"deathsEst2022": 49604,
+"deathsEst2023": 45204,
+"pop2022": 5853355
 },
 "CT": {
 "name": "Connecticut",
@@ -92,9 +92,9 @@
 "estabHomes": 199,
 "estabCemeteries": 88,
 "estab": 287,
-"deathsEst2022": 34874,
-"deathsEst2023": 32977,
-"pop2022": 3617925
+"deathsEst2022": 34903,
+"deathsEst2023": 33014,
+"pop2022": 3618707
 },
 "DE": {
 "name": "Delaware",
@@ -104,9 +104,9 @@
 "estabHomes": 49,
 "estabCemeteries": 17,
 "estab": 66,
-"deathsEst2022": 11511,
-"deathsEst2023": 10920,
-"pop2022": 1020625
+"deathsEst2022": 11508,
+"deathsEst2023": 10983,
+"pop2022": 1020279
 },
 "DC": {
 "name": "District of Columbia",
@@ -116,9 +116,9 @@
 "estabHomes": 18,
 "estabCemeteries": 7,
 "estab": 25,
-"deathsEst2022": 5603,
-"deathsEst2023": 5035,
-"pop2022": 676725
+"deathsEst2022": 5567,
+"deathsEst2023": 5050,
+"pop2022": 674501
 },
 "FL": {
 "name": "Florida",
@@ -128,9 +128,9 @@
 "estabHomes": 683,
 "estabCemeteries": 221,
 "estab": 904,
-"deathsEst2022": 260497,
-"deathsEst2023": 231613,
-"pop2022": 22379312
+"deathsEst2022": 260264,
+"deathsEst2023": 231949,
+"pop2022": 22413989
 },
 "GA": {
 "name": "Georgia",
@@ -140,9 +140,9 @@
 "estabHomes": 443,
 "estabCemeteries": 115,
 "estab": 558,
-"deathsEst2022": 110352,
-"deathsEst2023": 98278,
-"pop2022": 10931805
+"deathsEst2022": 110519,
+"deathsEst2023": 98375,
+"pop2022": 10929992
 },
 "HI": {
 "name": "Hawaii",
@@ -152,9 +152,9 @@
 "estabHomes": 22,
 "estabCemeteries": 7,
 "estab": 29,
-"deathsEst2022": 13440,
-"deathsEst2023": 12913,
-"pop2022": 1440359
+"deathsEst2022": 13490,
+"deathsEst2023": 12979,
+"pop2022": 1437812
 },
 "ID": {
 "name": "Idaho",
@@ -164,9 +164,9 @@
 "estabHomes": 62,
 "estabCemeteries": 12,
 "estab": 74,
-"deathsEst2022": 18941,
-"deathsEst2023": 16798,
-"pop2022": 1944299
+"deathsEst2022": 18939,
+"deathsEst2023": 16829,
+"pop2022": 1942951
 },
 "IL": {
 "name": "Illinois",
@@ -176,9 +176,9 @@
 "estabHomes": 768,
 "estabCemeteries": 236,
 "estab": 1004,
-"deathsEst2022": 127015,
-"deathsEst2023": 116911,
-"pop2022": 12621821
+"deathsEst2022": 127075,
+"deathsEst2023": 116926,
+"pop2022": 12609577
 },
 "IN": {
 "name": "Indiana",
@@ -188,9 +188,9 @@
 "estabHomes": 507,
 "estabCemeteries": 159,
 "estab": 666,
-"deathsEst2022": 79651,
-"deathsEst2023": 72089,
-"pop2022": 6844545
+"deathsEst2022": 79703,
+"deathsEst2023": 72091,
+"pop2022": 6841491
 },
 "IA": {
 "name": "Iowa",
@@ -200,9 +200,9 @@
 "estabHomes": 334,
 "estabCemeteries": 86,
 "estab": 420,
-"deathsEst2022": 35586,
-"deathsEst2023": 32979,
-"pop2022": 3202820
+"deathsEst2022": 35685,
+"deathsEst2023": 32987,
+"pop2022": 3201890
 },
 "KS": {
 "name": "Kansas",
@@ -212,9 +212,9 @@
 "estabHomes": 233,
 "estabCemeteries": 47,
 "estab": 280,
-"deathsEst2022": 33207,
-"deathsEst2023": 30190,
-"pop2022": 2937324
+"deathsEst2022": 33232,
+"deathsEst2023": 30221,
+"pop2022": 2938034
 },
 "KY": {
 "name": "Kentucky",
@@ -224,9 +224,9 @@
 "estabHomes": 385,
 "estabCemeteries": 100,
 "estab": 485,
-"deathsEst2022": 61278,
-"deathsEst2023": 54405,
-"pop2022": 4519233
+"deathsEst2022": 61378,
+"deathsEst2023": 54273,
+"pop2022": 4521238
 },
 "LA": {
 "name": "Louisiana",
@@ -236,9 +236,9 @@
 "estabHomes": 261,
 "estabCemeteries": 62,
 "estab": 323,
-"deathsEst2022": 56802,
-"deathsEst2023": 50209,
-"pop2022": 4593687
+"deathsEst2022": 56822,
+"deathsEst2023": 50219,
+"pop2022": 4600892
 },
 "ME": {
 "name": "Maine",
@@ -248,9 +248,9 @@
 "estabHomes": 85,
 "estabCemeteries": 30,
 "estab": 115,
-"deathsEst2022": 17966,
-"deathsEst2023": 17061,
-"pop2022": 1390922
+"deathsEst2022": 17964,
+"deathsEst2023": 17066,
+"pop2022": 1391585
 },
 "MD": {
 "name": "Maryland",
@@ -260,9 +260,9 @@
 "estabHomes": 216,
 "estabCemeteries": 96,
 "estab": 312,
-"deathsEst2022": 57638,
-"deathsEst2023": 53835,
-"pop2022": 6192440
+"deathsEst2022": 57669,
+"deathsEst2023": 54005,
+"pop2022": 6183257
 },
 "MA": {
 "name": "Massachusetts",
@@ -272,9 +272,9 @@
 "estabHomes": 389,
 "estabCemeteries": 113,
 "estab": 502,
-"deathsEst2022": 63764,
-"deathsEst2023": 61574,
-"pop2022": 7022468
+"deathsEst2022": 63685,
+"deathsEst2023": 61772,
+"pop2022": 7025465
 },
 "MI": {
 "name": "Michigan",
@@ -284,9 +284,9 @@
 "estabHomes": 540,
 "estabCemeteries": 151,
 "estab": 691,
-"deathsEst2022": 117941,
-"deathsEst2023": 106040,
-"pop2022": 10050877
+"deathsEst2022": 117925,
+"deathsEst2023": 106173,
+"pop2022": 10043906
 },
 "MN": {
 "name": "Minnesota",
@@ -296,9 +296,9 @@
 "estabHomes": 300,
 "estabCemeteries": 114,
 "estab": 414,
-"deathsEst2022": 53371,
-"deathsEst2023": 49940,
-"pop2022": 5721621
+"deathsEst2022": 53415,
+"deathsEst2023": 49962,
+"pop2022": 5727565
 },
 "MS": {
 "name": "Mississippi",
@@ -308,9 +308,9 @@
 "estabHomes": 199,
 "estabCemeteries": 34,
 "estab": 233,
-"deathsEst2022": 40616,
-"deathsEst2023": 35781,
-"pop2022": 2941939
+"deathsEst2022": 40681,
+"deathsEst2023": 35712,
+"pop2022": 2941237
 },
 "MO": {
 "name": "Missouri",
@@ -320,9 +320,9 @@
 "estabHomes": 415,
 "estabCemeteries": 124,
 "estab": 539,
-"deathsEst2022": 75622,
-"deathsEst2023": 68514,
-"pop2022": 6179414
+"deathsEst2022": 75703,
+"deathsEst2023": 68565,
+"pop2022": 6179285
 },
 "MT": {
 "name": "Montana",
@@ -332,9 +332,9 @@
 "estabHomes": 47,
 "estabCemeteries": 21,
 "estab": 68,
-"deathsEst2022": 12886,
-"deathsEst2023": 11392,
-"pop2022": 1122095
+"deathsEst2022": 12991,
+"deathsEst2023": 11433,
+"pop2022": 1121533
 },
 "NE": {
 "name": "Nebraska",
@@ -344,9 +344,9 @@
 "estabHomes": 152,
 "estabCemeteries": 37,
 "estab": 189,
-"deathsEst2022": 19385,
-"deathsEst2023": 18408,
-"pop2022": 1972246
+"deathsEst2022": 19432,
+"deathsEst2023": 18435,
+"pop2022": 1972595
 },
 "NV": {
 "name": "Nevada",
@@ -356,9 +356,9 @@
 "estabHomes": 67,
 "estabCemeteries": 19,
 "estab": 86,
-"deathsEst2022": 33468,
+"deathsEst2022": 33461,
 "deathsEst2023": 29391,
-"pop2022": 3176116
+"pop2022": 3177672
 },
 "NH": {
 "name": "New Hampshire",
@@ -368,9 +368,9 @@
 "estabHomes": 55,
 "estabCemeteries": 19,
 "estab": 74,
-"deathsEst2022": 14714,
-"deathsEst2023": 14322,
-"pop2022": 1396678
+"deathsEst2022": 14712,
+"deathsEst2023": 14334,
+"pop2022": 1396647
 },
 "NJ": {
 "name": "New Jersey",
@@ -380,9 +380,9 @@
 "estabHomes": 460,
 "estabCemeteries": 173,
 "estab": 633,
-"deathsEst2022": 82754,
-"deathsEst2023": 77131,
-"pop2022": 9295227
+"deathsEst2022": 82755,
+"deathsEst2023": 77211,
+"pop2022": 9298402
 },
 "NM": {
 "name": "New Mexico",
@@ -392,9 +392,9 @@
 "estabHomes": 68,
 "estabCemeteries": 14,
 "estab": 82,
-"deathsEst2022": 25427,
-"deathsEst2023": 22436,
-"pop2022": 2113868
+"deathsEst2022": 25472,
+"deathsEst2023": 22367,
+"pop2022": 2112859
 },
 "NY": {
 "name": "New York",
@@ -404,9 +404,9 @@
 "estabHomes": 1040,
 "estabCemeteries": 414,
 "estab": 1454,
-"deathsEst2022": 176582,
-"deathsEst2023": 166424,
-"pop2022": 19703747
+"deathsEst2022": 176586,
+"deathsEst2023": 166689,
+"pop2022": 19713025
 },
 "NC": {
 "name": "North Carolina",
@@ -416,9 +416,9 @@
 "estabHomes": 515,
 "estabCemeteries": 154,
 "estab": 669,
-"deathsEst2022": 118218,
-"deathsEst2023": 108857,
-"pop2022": 10710793
+"deathsEst2022": 118289,
+"deathsEst2023": 108957,
+"pop2022": 10705768
 },
 "ND": {
 "name": "North Dakota",
@@ -428,9 +428,9 @@
 "estabHomes": 47,
 "estabCemeteries": 22,
 "estab": 69,
-"deathsEst2022": 7334,
-"deathsEst2023": 6907,
-"pop2022": 781057
+"deathsEst2022": 7368,
+"deathsEst2023": 6936,
+"pop2022": 780191
 },
 "OH": {
 "name": "Ohio",
@@ -440,9 +440,9 @@
 "estabHomes": 828,
 "estabCemeteries": 259,
 "estab": 1087,
-"deathsEst2022": 149198,
-"deathsEst2023": 131659,
-"pop2022": 11777874
+"deathsEst2022": 149201,
+"deathsEst2023": 131764,
+"pop2022": 11764950
 },
 "OK": {
 "name": "Oklahoma",
@@ -452,9 +452,9 @@
 "estabHomes": 246,
 "estabCemeteries": 41,
 "estab": 287,
-"deathsEst2022": 51638,
-"deathsEst2023": 45300,
-"pop2022": 4026229
+"deathsEst2022": 51596,
+"deathsEst2023": 45126,
+"pop2022": 4025327
 },
 "OR": {
 "name": "Oregon",
@@ -464,9 +464,9 @@
 "estabHomes": 129,
 "estabCemeteries": 57,
 "estab": 186,
-"deathsEst2022": 46451,
-"deathsEst2023": 43502,
-"pop2022": 4247372
+"deathsEst2022": 46314,
+"deathsEst2023": 43482,
+"pop2022": 4245964
 },
 "PA": {
 "name": "Pennsylvania",
@@ -476,9 +476,9 @@
 "estabHomes": 967,
 "estabCemeteries": 495,
 "estab": 1462,
-"deathsEst2022": 155242,
-"deathsEst2023": 141059,
-"pop2022": 12984990
+"deathsEst2022": 155234,
+"deathsEst2023": 141231,
+"pop2022": 12984655
 },
 "RI": {
 "name": "Rhode Island",
@@ -488,9 +488,9 @@
 "estabHomes": 66,
 "estabCemeteries": 31,
 "estab": 97,
-"deathsEst2022": 11103,
-"deathsEst2023": 10508,
-"pop2022": 1099498
+"deathsEst2022": 11068,
+"deathsEst2023": 10543,
+"pop2022": 1098275
 },
 "SC": {
 "name": "South Carolina",
@@ -500,9 +500,9 @@
 "estabHomes": 281,
 "estabCemeteries": 94,
 "estab": 375,
-"deathsEst2022": 64615,
-"deathsEst2023": 58965,
-"pop2022": 5287935
+"deathsEst2022": 64806,
+"deathsEst2023": 59063,
+"pop2022": 5288957
 },
 "SD": {
 "name": "South Dakota",
@@ -512,9 +512,9 @@
 "estabHomes": 73,
 "estabCemeteries": 20,
 "estab": 93,
-"deathsEst2022": 9207,
-"deathsEst2023": 8525,
-"pop2022": 909723
+"deathsEst2022": 9282,
+"deathsEst2023": 8586,
+"pop2022": 909156
 },
 "TN": {
 "name": "Tennessee",
@@ -524,9 +524,9 @@
 "estabHomes": 403,
 "estabCemeteries": 125,
 "estab": 528,
-"deathsEst2022": 91578,
-"deathsEst2023": 81180,
-"pop2022": 7062217
+"deathsEst2022": 91620,
+"deathsEst2023": 81142,
+"pop2022": 7063325
 },
 "TX": {
 "name": "Texas",
@@ -536,9 +536,9 @@
 "estabHomes": 1016,
 "estabCemeteries": 280,
 "estab": 1296,
-"deathsEst2022": 261155,
-"deathsEst2023": 232364,
-"pop2022": 30113488
+"deathsEst2022": 260655,
+"deathsEst2023": 231625,
+"pop2022": 30118002
 },
 "UT": {
 "name": "Utah",
@@ -548,9 +548,9 @@
 "estabHomes": 94,
 "estabCemeteries": 15,
 "estab": 109,
-"deathsEst2022": 23312,
-"deathsEst2023": 21196,
-"pop2022": 3391011
+"deathsEst2022": 23362,
+"deathsEst2023": 21147,
+"pop2022": 3393928
 },
 "VT": {
 "name": "Vermont",
@@ -560,9 +560,9 @@
 "estabHomes": 42,
 "estabCemeteries": 21,
 "estab": 63,
-"deathsEst2022": 7178,
-"deathsEst2023": 6857,
-"pop2022": 648142
+"deathsEst2022": 7202,
+"deathsEst2023": 6833,
+"pop2022": 647614
 },
 "VA": {
 "name": "Virginia",
@@ -572,9 +572,9 @@
 "estabHomes": 382,
 "estabCemeteries": 127,
 "estab": 509,
-"deathsEst2022": 86147,
-"deathsEst2023": 79759,
-"pop2022": 8683414
+"deathsEst2022": 86290,
+"deathsEst2023": 79649,
+"pop2022": 8681038
 },
 "WA": {
 "name": "Washington",
@@ -584,9 +584,9 @@
 "estabHomes": 174,
 "estabCemeteries": 99,
 "estab": 273,
-"deathsEst2022": 70873,
-"deathsEst2023": 67819,
-"pop2022": 7794123
+"deathsEst2022": 70619,
+"deathsEst2023": 67733,
+"pop2022": 7786828
 },
 "WV": {
 "name": "West Virginia",
@@ -596,9 +596,9 @@
 "estabHomes": 195,
 "estabCemeteries": 89,
 "estab": 284,
-"deathsEst2022": 29906,
-"deathsEst2023": 25911,
-"pop2022": 1774122
+"deathsEst2022": 29938,
+"deathsEst2023": 25805,
+"pop2022": 1774003
 },
 "WI": {
 "name": "Wisconsin",
@@ -608,9 +608,9 @@
 "estabHomes": 412,
 "estabCemeteries": 133,
 "estab": 545,
-"deathsEst2022": 63549,
-"deathsEst2023": 58788,
-"pop2022": 5903975
+"deathsEst2022": 63557,
+"deathsEst2023": 58672,
+"pop2022": 5903472
 },
 "WY": {
 "name": "Wyoming",
@@ -620,9 +620,9 @@
 "estabHomes": null,
 "estabCemeteries": null,
 "estab": 27,
-"deathsEst2022": 6728,
-"deathsEst2023": 5706,
-"pop2022": 581978
+"deathsEst2022": 6748,
+"deathsEst2023": 5701,
+"pop2022": 581742
 }
 }
 }

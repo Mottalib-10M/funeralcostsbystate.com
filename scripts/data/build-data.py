@@ -5,7 +5,7 @@ Usage: python3 -I scripts/data/build-data.py [--raw <dir>]
 
 Downloads (with plain curl, no browser) into data/raw/ (kept out of git), then writes:
   src/data/death-care-2022.json  Census Economic Census 2022 (EC2281BASIC, NAICS 8122 / 812210 / 812220)
-                                 + Census population estimates NST-EST2024-ALLDATA (deaths by state)
+                                 + Census population estimates NST-EST2025-ALLDATA (deaths by state)
   src/data/life-tables.json      NCHS United States Life Tables 2024 (NVSR 75-05, tables 2 and 3)
                                  + NCHS U.S. State Life Tables 2022 (NVSR 74-12, tables XX-2 and XX-3)
   src/data/cpi-funeral.json      BLS CPI-U, Funeral expenses (CUUR0000SEGD02) and All items (CUUR0000SA0)
@@ -51,7 +51,7 @@ with zipfile.ZipFile(z) as zf:
             val = None if c[26] else int(c[25]) * 1000
             est = None if c[24] else int(c[23])  # RCPTOT in $1,000; a flag (D = withheld) means no value
             rev.setdefault(key, {})[c[15]] = {'revenue': val, 'estab': est}
-pe = fetch('https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-ALLDATA.csv', 'NST-EST2024-ALLDATA.csv')
+pe = fetch('https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv', 'NST-EST2025-ALLDATA.csv')
 deaths = {}
 for r in csv.DictReader(open(pe, encoding='latin-1')):
     if r['SUMLEV'] == '010': deaths['US'] = (int(r['DEATHS2022']), int(r['DEATHS2023']), int(r['POPESTIMATE2022']))
@@ -63,7 +63,7 @@ def row(key):
             'estabHomes': d['812210']['estab'], 'estabCemeteries': d['812220']['estab'], 'estab': d['8122']['estab'],
             'deathsEst2022': dd[0], 'deathsEst2023': dd[1], 'pop2022': dd[2]}
 dc = {'source': 'U.S. Census Bureau, 2022 Economic Census, table EC2281BASIC (NAICS 8122, 812210, 812220, all establishments); '
-                'U.S. Census Bureau, Vintage 2024 population estimates, NST-EST2024-ALLDATA (DEATHS2022 = 1 July 2021 to 30 June 2022, '
+                'U.S. Census Bureau, Vintage 2025 population estimates, NST-EST2025-ALLDATA (DEATHS2022 = 1 July 2021 to 30 June 2022, '
                 'DEATHS2023 = 1 July 2022 to 30 June 2023).',
       'us': row('US'), 'states': {a: {'name': n, **row(f)} for a, n, f in STATES}}
 json.dump(dc, open(os.path.join(OUT, 'death-care-2022.json'), 'w'), indent=0)

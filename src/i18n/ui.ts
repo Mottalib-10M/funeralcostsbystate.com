@@ -8,6 +8,6 @@ const en = {
   footerPopular: '',
   notFound: 'Nothing lives at this address. The funeral cost calculator, the cost of cremation and the final expense pages are one click away.',
   readMore: 'Read more', disclaimer: 'Estimates only, from Census Bureau, Labor Department and life table data and from Veterans Affairs, Social Security and IRS (tax agency) rules: general information, not financial, tax or legal advice.',
-  attribution: 'Life tables: Source: Centers for Disease Control and Prevention, National Center for Health Statistics, United States Life Tables, 2024, and U.S. State Life Tables, 2022, available free of charge at cdc.gov. Use of this material does not imply endorsement by the CDC, NCHS or the U.S. government. Death-care revenue and deaths: U.S. Census Bureau, 2022 Economic Census and Vintage 2024 population estimates; the per-death figures are our own calculations. Funeral prices: U.S. Bureau of Labor Statistics, Consumer Price Index.',
+  attribution: 'Life tables: Source: Centers for Disease Control and Prevention, National Center for Health Statistics, United States Life Tables, 2024, and U.S. State Life Tables, 2022, available free of charge at cdc.gov. Use of this material does not imply endorsement by the CDC, NCHS or the U.S. government. Death-care revenue and deaths: U.S. Census Bureau, 2022 Economic Census and Vintage 2025 population estimates; the per-death figures are our own calculations. Funeral prices: U.S. Bureau of Labor Statistics, Consumer Price Index.',
 };
 export function t(_lang: Locale) { return en; }
