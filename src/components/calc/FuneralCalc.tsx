@@ -21,7 +21,7 @@ import Toggle from '../ui/Toggle';
 import { funeralGap, STATES, stateName, latestMonth, trendField, trendFromField, type Sex, type StateCode, type Veteran } from '../../lib/engine/funeral';
 import { P } from '../../lib/engine/params';
 import { formatMoney, formatPercent, formatNumber } from '../../lib/format';
-import { readParams, num, str, updateURL } from '../../lib/url-state';
+import { readParams, num, str, updateURL, lienPartage } from '../../lib/url-state';
 import MentionExemple from './MentionExemple';
 import { FC_DEFAULTS, ETAT_MEMO, type Mode } from '../../lib/fc-defaults';
 
@@ -93,7 +93,7 @@ export default function FuneralCalc(p: Props) {
 
   const vetKind: Veteran = veteran === 'other' || veteran === 'unsure' ? 'none' : veteran;
   const r = useMemo(() => funeralGap({ state, age, sex, veteran: vetKind, ssa, saved, cover, plan, trend: trendFromField(trend) }), [state, age, sex, vetKind, ssa, saved, cover, plan, trend]);
-  const share = () => { try { navigator.clipboard.writeText(window.location.href); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard refused */ } };
+  const share = () => { try { navigator.clipboard.writeText(lienPartage()); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard refused */ } };
   const id = (x: string) => `${p.idPrefix ?? 'fc'}-${x}`;
   const row = (label: string, x: string, strong = false) => (
     <tr key={label} className={strong ? 'total' : ''}><td className="pr-2 text-navy-700">{label}</td><td className="tabular-nums text-right text-navy-900">{x}</td></tr>
